@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c8hlbc1j1qbsj"]
+
+[ext_resource type="Script" uid="uid://bir1mrujhq1qp" path="res://scripts/moving_platform.gd" id="1_1tdcd"]
+[ext_resource type="Texture2D" uid="uid://beyhq07bpqt03" path="res://assets/images/Tilemap/Terrain (16x16).png" id="1_ms375"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1tdcd"]
+size = Vector2(33, 32)
+
+[node name="MovingPlatform" type="AnimatableBody2D" unique_id=1947334965]
+script = ExtResource("1_1tdcd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=889984958]
+texture_filter = 1
+texture = ExtResource("1_ms375")
+region_enabled = true
+region_rect = Rect2(47.04344, 129.17355, 32.243683, 30.477905)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1125929973]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_1tdcd")
