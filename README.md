@@ -18,11 +18,7 @@
   <img src="https://img.shields.io/github/v/release/AdityaRaj-io-dev/Pixel-Bound?style=for-the-badge&color=2ea44f&label=Download%20Game" />
 </a>
 
-<br><br>
 
-🎓 **Innovation & Design Thinking Lab** · B.Tech CSE (Sec B) · **HIET Ghaziabad** (Powered by Sunstone)
-
-<br>
 
 [![Play Now](https://img.shields.io/badge/⬇️_DOWNLOAD_LATEST_RELEASE-2ea44f?style=for-the-badge)](https://github.com/AdityaRaj-io-dev/Pixel-Bound/releases)
 
