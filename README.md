@@ -243,7 +243,7 @@ cd Pixel-Bound
 
 | Player | Class | Special Ability |
 | :--- | :---: | :--- |
-| **Yatharth Singh** | 👑 Lead Developer | Core gameplay engine, GDScript physics & Godot architecture |
+| **Yatharth Singh** | 👑 Lead Developer | Core gameplay engine, GDScript physics & Godot architecture |(https://github.com/syatharth753-rgb)
 | **Aditya Raj** ([@AdityaRaj-io-dev](https://github.com/AdityaRaj-io-dev)) | 🐛 Scriptwriter & Tester | Scripting, repo management & bug-hunting |
 | **Hanshika Verma** | 🎨 Presenter & Researcher | Project presentation & research |
 | **Ambika** | 📝 Documentation Lead | Complete project documentation |
